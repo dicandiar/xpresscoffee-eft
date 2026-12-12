@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.xpresscoffee.controller.MainController" spacing="14">
+<Label text="XpressCoffee"/>
+<Label text="Inventario de productos · EFT DSY1102"/>
+<HBox spacing="10">
+<TextField fx:id="buscar" promptText="Buscar código o proveedor" HBox.hgrow="ALWAYS"/>
+<Button text="Nuevo Producto" onAction="#onNuevo"/>
+<Button text="Editar" onAction="#onEditar"/>
+<Button text="Eliminar" onAction="#onEliminar"/>
+</HBox>
+<TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+<columns>
+<TableColumn fx:id="codigo" text="Código" prefWidth="100"/>
+<TableColumn fx:id="tipo" text="Tipo" prefWidth="100"/>
+<TableColumn fx:id="nombre" text="Nombre" prefWidth="180"/>
+<TableColumn fx:id="proveedor" text="Proveedor" prefWidth="180"/>
+<TableColumn fx:id="stock" text="Stock" prefWidth="80"/>
+<TableColumn fx:id="estado" text="Estado" prefWidth="130"/>
+<TableColumn fx:id="precio" text="Precio Final" prefWidth="130"/>
+</columns>
+</TableView>
+<Label fx:id="mensaje"/>
+</VBox>
