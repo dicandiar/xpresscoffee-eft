@@ -12,5 +12,4 @@ public class App extends Application {
         stage.show();
     }
     // Sistema XpressCoffee - Evaluacion Final Transversal
-    //PROBANDO NUEVAMENTE
 }
